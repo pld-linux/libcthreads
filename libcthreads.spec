@@ -3,13 +3,13 @@
 Summary:	Library to support cross-platform C threads functions
 Summary(pl.UTF-8):	Biblioteka wspierająca wieloplatformowe funkcje obsługi wątków w C
 Name:		libcthreads
-Version:	20260530
+Version:	20260703
 Release:	1
 License:	LGPL v3+
 Group:		Libraries
 #Source0Download: https://github.com/libyal/libcthreads/releases
 Source0:	https://github.com/libyal/libcthreads/releases/download/%{version}/%{name}-alpha-%{version}.tar.gz
-# Source0-md5:	439093c772f0d67f6567ae8a7e4d1aec
+# Source0-md5:	858c1d3baee009f696e77166ef71363d
 URL:		https://github.com/libyal/libcthreads/
 BuildRequires:	autoconf >= 2.71
 BuildRequires:	automake >= 1.6
