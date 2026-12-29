@@ -17,7 +17,7 @@ BuildRequires:	gettext-tools >= 0.21
 BuildRequires:	libcerror-devel >= %{libcerror_ver}
 BuildRequires:	libtool >= 2:2
 BuildRequires:	pkgconfig
-Requires:	libcerror >= %{libcerror_ver}
+Requires:	libcerror%{?_isa} >= %{libcerror_ver}
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
 
 %description
@@ -31,8 +31,8 @@ wątków w C.
 Summary:	Header files for libcthreads library
 Summary(pl.UTF-8):	Pliki nagłówkowe biblioteki libcthreads
 Group:		Development/Libraries
-Requires:	%{name} = %{version}-%{release}
-Requires:	libcerror-devel >= %{libcerror_ver}
+Requires:	%{name}%{?_isa} = %{version}-%{release}
+Requires:	libcerror-devel%{?_isa} >= %{libcerror_ver}
 
 %description devel
 Header files for libcthreads library.
@@ -44,7 +44,7 @@ Pliki nagłówkowe biblioteki libcthreads.
 Summary:	Static libcthreads library
 Summary(pl.UTF-8):	Statyczna biblioteka libcthreads
 Group:		Development/Libraries
-Requires:	%{name}-devel = %{version}-%{release}
+Requires:	%{name}-devel%{?_isa} = %{version}-%{release}
 
 %description static
 Static libcthreads library.
